@@ -15,7 +15,7 @@ open your preferred web browser to the dedicated page.
 ## Resources
 
 ### Important concepts
-#### **~OSI layers~**
+#### **\~OSI layers\~**
 The OSI Model is a conceptual framework used to describe how data is transmitted across a network using a structured seven-layer architecture.
 
 **Layer 1: The Physical Layer ->** Its primary mission is the transmission of raw, unstructured bitstreams over a physical medium from one node to the next. _E.g. Bits, Ethernet Cable, USB_
@@ -32,22 +32,22 @@ The OSI Model is a conceptual framework used to describe how data is transmitted
 
 **Layer 7: The Application Layer ->** Acts as the interface between the software user and the network. Produces the data to be sent and displays data received from other layers. _E.g. HTTPS, FTP, DNS_
 
-#### **~TCP~**
+#### **\~TCP\~**
 Protocol that allows devices to communicate reliably over a network. It ensures that data reaches the destination correctly and in the right order, even if parts of the network are slow or unreliable.
 
-#### **~IP addresses~**
+#### **\~IP addresses\~**
 Unique numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication. Its two main purposes are identifying a device on the network and locating the device to enable communication with other devices over a network like the Internet.
 
-#### **~Subnet masks~**
+#### **\~Subnet masks\~**
 32-bit number that splits an IP Address into a network prefix and a host identifier.
 
-#### **~Routers~**
+#### **\~Routers\~**
 A router is a networking device that forwards data packets between different computer networks. It connects multiple packet-switched networks or subnetworks, managing traffic by directing packets to their intended IP addresses. Routers allow multiple devices to share an Internet connection efficiently.
 
-#### **~Switches~**
+#### **\~Switches\~**
 The Switch is a network device that is used to segment the networks into different subnetworks called subnets or LAN segments. It is responsible for filtering and forwarding the packets between LAN segments based on MAC address. 
 
-#### **~Default gateways~**
+#### **\~Default gateways\~**
 A default gateway is a route to which information is passed when the device does not know where the destination is present.
 
 ### Bibliography
