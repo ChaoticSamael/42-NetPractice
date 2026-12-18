@@ -1,9 +1,9 @@
-_This project was crated as part of the 42 curriculum by elangari._
-# NetPractice
+_This project was crated as part of the 42 curriculum by elangari (ChaoticSamael)._
+# 42-NetPractice
 
 ## Description
 This project is a general practical exercise designed as an introduction to the basics of computer networking.
-It consists on a series of exercises where you must configure local networks made of devices that communicat with each other and with the internet.
+It consists on a series of exercises where you must configure local networks made of devices that communicate with each other and with the internet.
 
 ## Instructions
 1. First, download the file attached to the project’s page.
